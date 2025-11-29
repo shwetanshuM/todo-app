@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Ultimate TODO App</title>
+
+  <script>
+    function signup_redirect() {
+      window.location.href = "signup.html";
+    }
+
+    function signin_redirect() {
+      window.location.href = "signin.html";
+    }
+  </script>
+</head>
+
+<body>
+  <div id="header">Seamless Accurate TODO APP</div>
+
+  <div id="details">
+    create, read, update and delete todos anytime you want
+  </div>
+
+  <div id="signup_signin">
+    <button onclick="signup_redirect()">sign up</button>
+    <button onclick="signin_redirect()">sign in</button>
+  </div>
+
+  <div id="features">
+    <ul>
+      <li>passwords are hashed using bcrypt and jwt-based login ensures security.</li>
+      <li>all inputs are validated with zod for clean and safe data handling.</li>
+      <li>each user can view and manage only their own todos.</li>
+      <li>complete todo system: create, edit, delete, and mark as complete.</li>
+      <li>clean backend structure with routers, middleware, env config.</li>
+    </ul>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Document</title>
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+<script src="./todos.js" defer></script>
+
+</head>
+<body>
+  <div id="user_todos">
+    <h2>Your Todos</h2>
+    <button onclick="logout()">log out</button>
+
+  </div>
+  <div id="create_todo">
+    <input type="text" id="title" placeholder="title">
+    <input type="text" id="description" placeholder="description">
+    <button onclick="createTodo()">create todo</button>
+  </div>
+
+  
+</body>
+</html>
